@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://flex-motors-gray.vercel.app/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://flex-motors-gray.vercel.app/images/hero-bmw-branca.jpg</image:loc>
+      <image:title>Centro Automotivo Flex Motors</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://flex-motors-gray.vercel.app/images/hero-bmw-m3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://flex-motors-gray.vercel.app/images/hero-fiat-cronos.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://flex-motors-gray.vercel.app/images/mecanico-motor.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://flex-motors-gray.vercel.app/images/oficina-ilustrativa.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://flex-motors-gray.vercel.app/images/transmissao-automatica.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://flex-motors-gray.vercel.app/images/flex-motors-logo.png</image:loc>
+      <image:title>Logo Flex Motors</image:title>
+    </image:image>
+  </url>
+</urlset>
